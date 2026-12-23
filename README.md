@@ -1,7 +1,12 @@
 # Ember Coast Kart
 
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/mohsen2706/ember-coast-kart/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/mohsen2706/ember-coast-kart/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+
 An original, offline arcade kart racer built for the make.fun bounty
-`best-kart-racer-game-20261222-1600` ("Make the best kart racer game").
+`best-kart-racer-game-20261222-1600` ("Make the best kart racer game") on
+[make.fun](https://make.fun).
 
 Six karts, three laps around a coastal circuit with a dirt shortcut across
 the north-west hairpin. Drift with intent, charge a mini-turbo, grab item
